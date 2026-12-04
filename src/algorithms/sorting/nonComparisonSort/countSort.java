@@ -1,4 +1,4 @@
-package algorithms.sorting;
+package algorithms.sorting.nonComparisonSort;
 
 public class countSort {
     public static void main(String[] args) {

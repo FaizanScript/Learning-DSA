@@ -1,4 +1,4 @@
-package algorithms.sorting;
+package algorithms.sorting.comparisonSort;
 
 import java.util.Arrays;
 
